@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Python Programming",
+        "skills": ["Python"],
+        "prerequisites": [],
+        "level": "Beginner"
+    },
+    {
+        "name": "SQL and Databases",
+        "skills": ["SQL", "Databases"],
+        "prerequisites": ["Python"],
+        "level": "Beginner"
+    },
+    {
+        "name": "Statistics for Data Science",
+        "skills": ["Statistics"],
+        "prerequisites": ["Python"],
+        "level": "Beginner"
+    },
+    {
+        "name": "Pandas and NumPy",
+        "skills": ["Pandas", "NumPy"],
+        "prerequisites": ["Python"],
+        "level": "Beginner"
+    },
+    {
+        "name": "Data Visualization",
+        "skills": ["Matplotlib", "Data Visualization"],
+        "prerequisites": ["Pandas", "NumPy"],
+        "level": "Beginner"
+    },
+    {
+        "name": "Machine Learning",
+        "skills": ["Machine Learning"],
+        "prerequisites": ["Python", "Statistics", "Pandas", "NumPy"],
+        "level": "Intermediate"
+    },
+    {
+        "name": "Scikit-learn",
+        "skills": ["Scikit-learn"],
+        "prerequisites": ["Machine Learning"],
+        "level": "Intermediate"
+    },
+    {
+        "name": "Deep Learning",
+        "skills": ["Deep Learning", "Neural Networks"],
+        "prerequisites": ["Machine Learning"],
+        "level": "Advanced"
+    },
+    {
+        "name": "Natural Language Processing",
+        "skills": ["NLP"],
+        "prerequisites": ["Machine Learning"],
+        "level": "Advanced"
+    },
+    {
+        "name": "Machine Learning Projects",
+        "skills": ["Projects", "Machine Learning"],
+        "prerequisites": ["Machine Learning", "Scikit-learn"],
+        "level": "Intermediate"
+    }
+]
